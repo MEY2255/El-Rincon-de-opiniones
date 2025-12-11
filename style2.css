@@ -1,0 +1,109 @@
+ /* --- ESTILOS CSS --- */
+
+        /* Definiciones de color morado */
+        :root {
+            --color-fondo: #2e1d3e; /* Morado oscuro para el fondo */
+            --color-principal: #9c27b0; /* Morado medio para resaltado */
+            --color-texto: #e1bee7; /* Morado claro/lila para el texto */
+            --color-acento: #ce93d8; /* Morado intermedio para bordes */
+        }
+
+        /* Estilos generales del cuerpo */
+        body {
+            font-family: 'Arial', sans-serif;
+            margin: 0;
+            padding: 20px;
+            background-color: var(--color-fondo);
+            color: var(--color-texto);
+            line-height: 1.6;
+        }
+
+        /* Contenedor principal para dividir la página */
+        .contenedor-principal {
+            display: flex;
+            max-width: 1000px;
+            margin: 50px auto;
+            background-color: #3b2851; /* Un poco más claro que el fondo */
+            padding: 30px;
+            border-radius: 10px;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.4);
+            border: 2px solid var(--color-acento);
+        }
+
+        /* Sección de texto (Lado Izquierdo) */
+        .seccion-texto {
+            flex: 1; /* Ocupa el espacio restante */
+            padding-right: 20px;
+            order: 1; /* Asegura que el texto esté a la izquierda */
+        }
+
+        /* CSS: Estilo para el botón */
+        .trailer-inicio {
+            background-color: #8A2BE2; /* Lila o violeta */
+            color: white; /* Color del texto */
+            padding: 10px 20px; /* Espaciado interno */
+            border: none; /* Sin borde */
+            border-radius: 5px; /* Bordes redondeados */
+            cursor: pointer; /* Cursor de mano */
+            font-size: 16px;
+            }
+
+        /* Efecto al pasar el mouse (opcional) */
+        .trailer-inicio:hover {
+            background-color: #9370DB; /* Lila más claro o diferente al pasar */
+            }
+
+
+
+
+        /* Sección de imagen (Lado Derecho) */
+        .seccion-imagen {
+            flex-shrink: 0; /* Evita que la imagen se reduzca demasiado */
+            width: 40%; /* Un ancho fijo para la imagen */
+            text-align: right;
+            order: 2; /* Asegura que la imagen esté a la derecha */
+        }
+
+        /* Estilos para el encabezado */
+        h1 {
+            color: var(--color-principal);
+            border-bottom: 2px solid var(--color-acento);
+            padding-bottom: 10px;
+        }
+
+        /* Estilos para la imagen */
+        .mi-imagen {
+            width: 100%;
+            height: auto;
+            border-radius: 8px;
+            border: 3px solid var(--color-principal);
+            display: block; /* Elimina espacio extra debajo de la imagen */
+        }
+
+        /* Adaptación para pantallas pequeñas (opcional, pero recomendado) */
+        @media (max-width: 768px) {
+            .contenedor-principal {
+                flex-direction: column; /* Apila el contenido verticalmente */
+            }
+            .seccion-texto, .seccion-imagen {
+                width: 100%;
+                padding: 0;
+            }
+            .seccion-imagen {
+                margin-top: 20px; /* Espacio después del texto */
+                text-align: center;
+            }
+            .mi-imagen {
+                max-width: 300px; /* Limita el tamaño de la imagen apilada */
+                margin: 0 auto;
+            }
+        }
+
+        footer {
+    
+    background-color: #c217c2; 
+    color: white; 
+    text-align: center; /* Centra el texto */
+    padding: 20px 0; /* Espaciado interno superior e inferior */
+    width: 100%; /* Asegura que ocupe todo el ancho */
+}
